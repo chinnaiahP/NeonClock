@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>374</width>
+    <height>136</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Neon Clock</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow { background-color: black; }</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+       <widget class="QLabel" name="clockLabel">
+        <property name="styleSheet">
+         <string notr="true"> QLabel { font-size: 60px; font-family: &quot;Courier New&quot;, monospace; color: #39FF14; font-weight: bold; } </string>
+        </property>
+        <property name="text">
+         <string>00:00:00</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QComboBox" name="timezoneComboBox">
+      <property name="styleSheet">
+       <string notr="true"> QComboBox { font-size: 20px; color: #39FF14; background-color: black; border: 1px solid #39FF14; padding: 5px; } QComboBox QAbstractItemView { background-color: black; color: #39FF14; selection-background-color: #0f0; } </string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

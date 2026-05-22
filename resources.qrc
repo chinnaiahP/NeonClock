@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/neon_clock.png</file>
+    </qresource>
+</RCC>
